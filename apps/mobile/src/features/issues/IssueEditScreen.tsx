@@ -72,6 +72,7 @@ export function IssueEditScreen({ route }: StaticScreenProps<IssueEditParams>) {
     >
       <TextInput
         multiline={!isTitle}
+        scrollEnabled={false}
         editable={!busy && original !== null}
         autoFocus
         accessibilityLabel={isTitle ? gt`Issue title` : gt`Issue description`}

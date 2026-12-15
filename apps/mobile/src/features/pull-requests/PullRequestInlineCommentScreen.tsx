@@ -119,6 +119,7 @@ export function PullRequestInlineCommentScreen({ route }: StaticScreenProps<Inli
       <PullRequestCompletionSuggestions completions={completions} />
       <TextInput
         multiline
+        scrollEnabled={false}
         selection={completions.selection}
         onSelectionChange={completions.onSelectionChange}
         onBlur={completions.onBlur}

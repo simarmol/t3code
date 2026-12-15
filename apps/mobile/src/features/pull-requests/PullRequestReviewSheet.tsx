@@ -200,6 +200,7 @@ export function PullRequestReviewSheet({
       <PullRequestCompletionSuggestions completions={completions} />
       <TextInput
         multiline
+        scrollEnabled={false}
         selection={completions.selection}
         onSelectionChange={completions.onSelectionChange}
         onBlur={completions.onBlur}
