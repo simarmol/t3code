@@ -156,6 +156,7 @@ export function PullRequestEditScreen({ route }: StaticScreenProps<PullRequestEd
       <PullRequestCompletionSuggestions completions={completions} />
       <TextInput
         multiline={params.field !== "title"}
+        scrollEnabled={false}
         selection={completions.selection}
         onSelectionChange={completions.onSelectionChange}
         onBlur={completions.onBlur}
